@@ -1,0 +1,57 @@
+name: 🆕 Nova credencial
+description: Sugira uma certificação, credencial prática ou curso gratuito de IA que ainda não está no mapa
+title: "[Nova credencial] "
+labels: ["nova credencial"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão! Antes de enviar, confira as regras do que entra no roadmap no [CONTRIBUTING.md](https://github.com/ddouglss/roadmap-ia/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: nome
+    attributes:
+      label: Nome da credencial
+      placeholder: "Ex.: Oracle OCI AI Foundations Associate"
+    validations:
+      required: true
+  - type: input
+    id: emissor
+    attributes:
+      label: Quem emite
+      placeholder: "Ex.: Oracle, Microsoft, Google, IBM"
+    validations:
+      required: true
+  - type: dropdown
+    id: nivel
+    attributes:
+      label: Em qual nível ela entra?
+      options:
+        - "Nível 1: certificação com exame oficial"
+        - "Nível 2: credencial prática (lab avaliado)"
+        - "Nível 3: curso com certificado ou badge"
+        - "Não tenho certeza"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link oficial
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: O que cobre e como funciona
+      description: Temas, formato (prova, lab, curso), duração, nota mínima, validade e prazos.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirma
+    attributes:
+      label: Confirmações
+      options:
+        - label: O treinamento e a avaliação que dão a credencial são gratuitos
+          required: true
+        - label: O link é da página oficial do emissor
+          required: true

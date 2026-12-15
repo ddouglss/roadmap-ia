@@ -1,0 +1,31 @@
+name: 🔗 Link quebrado ou dado desatualizado
+description: Avise sobre link que não abre, preço que mudou, prazo vencido ou informação errada
+title: "[Atualizar] "
+labels: ["atualização"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Qual credencial?
+      placeholder: "Ex.: Cisco Introdução à IA Moderna"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: O que está errado?
+      options:
+        - Link quebrado ou mudou de endereço
+        - Deixou de ser gratuita
+        - Prazo ou data mudou
+        - Formato da prova ou do lab mudou
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: correcao
+    attributes:
+      label: Qual é a informação correta?
+      description: Se puder, cole o link oficial que confirma.
+    validations:
+      required: true
